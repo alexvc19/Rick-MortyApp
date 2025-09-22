@@ -15,7 +15,7 @@ APP iOS desarrollada con **SwiftUI**, siguiendo **MVVM** y **Clean Architecture*
 
 - Xcode 15 o superior
 - iOS 16 o superior
-- Swift 5.9
+- Swift 6
 - SPM (Swift Package Manager) para dependencias
 
 ## Instalación
